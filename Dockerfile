@@ -1,6 +1,6 @@
 # The gateway: Caddy at a fixed version, plus the script that writes its configuration and the
 # maintenance page from variables at every start (README.md). Dependabot proposes the new Caddy.
-FROM caddy:2.11.7-alpine
+FROM caddy:2.11.9-alpine
 
 LABEL org.opencontainers.image.source="https://github.com/mbs-francesco-la-ruffa/gateway" \
       org.opencontainers.image.description="Gateway for Railway projects: routes the public domains over the private network and shows a maintenance page." \
